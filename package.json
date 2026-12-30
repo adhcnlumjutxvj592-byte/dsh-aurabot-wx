@@ -1,0 +1,13 @@
+{
+  "name": "dsh-aurabot-wx",
+  "version": "0.0.0-skeleton",
+  "description": "Independent open-source research skeleton for mapping QQ-side chat capabilities to a WeChat-side adapter. Not a DSH plugin, not registered, not enabled, does not take over messages.",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
